@@ -12,6 +12,7 @@ import {
   FAQ_ITEMS,
   WHATSAPP_DISPLAY,
   getWhatsAppUrl,
+  trackWhatsAppClick,
 } from "@/data/kitData";
 import { BrandMark } from "./BrandMark";
 
@@ -93,6 +94,7 @@ export function OfferAndFaqSection() {
                   href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick("oferta_investimento")}
                   className="mt-7 w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-[#C63222] hover:bg-[#A52618] text-[#FAF8F5] font-bold text-base px-7 py-4 shadow-[0_14px_30px_-10px_rgba(198,50,34,0.55)] transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <MessageCircle className="w-5 h-5" />
@@ -154,6 +156,7 @@ export function OfferAndFaqSection() {
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick("faq_duvidas")}
                 className="font-bold text-[#C63222] underline underline-offset-4 hover:text-[#A52618]"
               >
                 Pergunte direto no WhatsApp
@@ -182,6 +185,7 @@ export function OfferAndFaqSection() {
                   href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick("rodape")}
                   className="font-semibold hover:underline underline-offset-4"
                 >
                   WhatsApp {WHATSAPP_DISPLAY}
@@ -211,6 +215,7 @@ export function OfferAndFaqSection() {
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => trackWhatsAppClick("botao_flutuante")}
         className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#221E1C] hover:bg-[#C63222] text-[#FAF8F5] text-xs sm:text-sm font-bold px-4 py-3 shadow-[0_12px_30px_-8px_rgba(34,30,28,0.5)] border border-white/15 transition-all duration-200 hover:-translate-y-0.5"
         aria-label="Chamar Amanda Tobias no WhatsApp"
       >

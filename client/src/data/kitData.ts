@@ -1,6 +1,21 @@
 export const WHATSAPP_NUMBER = "5515991774143";
 export const WHATSAPP_DISPLAY = "(15) 99177-4143";
 
+declare global {
+  interface Window {
+    dataLayer?: Array<Record<string, unknown>>;
+  }
+}
+
+export function trackWhatsAppClick(origem: string): void {
+  if (typeof window === "undefined") return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: "clique_whatsapp",
+    whatsapp_origem: origem,
+  });
+}
+
 export function getWhatsAppUrl(
   message = "Oi Amanda! Vim pela página do Kit Frequência e quero garantir o meu."
 ): string {
