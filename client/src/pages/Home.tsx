@@ -1,24 +1,25 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import React from "react";
+import { Navbar } from "@/components/Navbar";
+import { HeroSection } from "@/components/HeroSection";
+import { PainPointsSection } from "@/components/PainPointsSection";
+import { SpreadsheetsShowcase } from "@/components/SpreadsheetsShowcase";
+import { PhysicalAndLiveSection } from "@/components/PhysicalAndLiveSection";
+import { JourneyAndAboutSection } from "@/components/JourneyAndAboutSection";
+import { TestimonialsSection } from "@/components/TestimonialsSection";
+import { OfferAndFaqSection } from "@/components/OfferAndFaqSection";
 
-/**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Workflow, Frontend Best Practices, Design Guide and Common Pitfalls
- */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
-
   return (
-    <div className="min-h-screen flex flex-col">
-      <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
+    <div className="min-h-screen flex flex-col bg-[#ECE7DF] text-[#221E1C]">
+      <Navbar />
+      <main className="flex-1">
+        <HeroSection />
+        <PainPointsSection />
+        <SpreadsheetsShowcase />
+        <PhysicalAndLiveSection />
+        <JourneyAndAboutSection />
+        <TestimonialsSection />
+        <OfferAndFaqSection />
       </main>
     </div>
   );
